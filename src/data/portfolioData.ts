@@ -56,6 +56,8 @@ export interface ExperienceItem {
   title: string;
   company: string;
   location: string;
+  workMode?: string;
+  status?: string;
   period: string;
   bullets: string[];
 }
@@ -85,17 +87,35 @@ export const ABOUT_COPY = {
   internshipBadge: "Full Stack Development Intern @ Cognifyz IT Solutions Pvt. Ltd.",
 };
 
-export const INTERNSHIP_EXPERIENCE: ExperienceItem = {
-  title: "Full Stack Development Intern",
-  company: "Cognifyz IT Solutions Pvt. Ltd.",
-  location: "Remote",
-  period: "Oct 2026 – Present",
-  bullets: [
-    "Develop responsive frontend components using React and TypeScript and integrate them with backend REST APIs.",
-    "Implement form validation, API data fetching, and authentication-related features while following the application's access-control requirements.",
-    "Work with relational databases to design schemas, write SQL queries, and troubleshoot API and database integration issues.",
-  ],
-};
+export const INTERNSHIP_EXPERIENCES: ExperienceItem[] = [
+  {
+    title: "Software Developer Intern (.NET)",
+    company: "Altroz Technologies Pvt. Ltd.",
+    location: "Pune, Maharashtra",
+    workMode: "On-site",
+    status: "Active Internship",
+    period: "November 2026 – Present",
+    bullets: [
+      "Gaining hands-on experience with C#, ASP.NET Core Web API, Dapper and Microsoft SQL Server through technical training and development exercises.",
+      "Built a local user management demo with login, dashboard, REST API integration and CRUD operations.",
+      "Learning layered architecture, dependency injection, database connectivity and API debugging while working with HRMS APIs using Postman.",
+    ],
+  },
+  {
+    title: "Full Stack Development Intern",
+    company: "Cognifyz IT Solutions Pvt. Ltd.",
+    location: "Remote",
+    status: "Active Internship",
+    period: "Oct 2026 – Present",
+    bullets: [
+      "Develop responsive frontend components using React and TypeScript and integrate them with backend REST APIs.",
+      "Implement form validation, API data fetching, and authentication-related features while following the application's access-control requirements.",
+      "Work with relational databases to design schemas, write SQL queries, and troubleshoot API and database integration issues.",
+    ],
+  },
+];
+
+export const INTERNSHIP_EXPERIENCE: ExperienceItem = INTERNSHIP_EXPERIENCES[1];
 
 export const PROJECTS: Project[] = [
   {
@@ -359,11 +379,11 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TECHNICAL_SKILLS = {
-  Languages: ["Java 17", "JavaScript (ES6+)", "TypeScript", "Python", "SQL", "HTML5", "CSS3"],
+  Languages: ["Java 17", "C#", "JavaScript (ES6+)", "TypeScript", "Python", "SQL", "HTML5", "CSS3"],
   Frontend: ["React.js", "Next.js", "React Query", "Redux Toolkit", "Tailwind CSS", "shadcn/ui", "Vite", "MapLibre GL JS", "Recharts"],
-  Backend: ["Spring Boot", "Spring Security", "Node.js", "Express.js", "FastAPI", "REST APIs", "gRPC", "Socket.io", "JPA/Hibernate", "SQLAlchemy", "JWT", "Role-Based Access Control (RBAC)"],
-  "Databases & Messaging": ["PostgreSQL", "PostGIS", "MySQL", "MongoDB", "Neo4j", "Redis", "Redpanda (Kafka)"],
-  "DevOps, Testing & Tools": ["Docker", "Docker Compose", "Nginx", "Flyway", "Alembic", "Git", "GitHub Actions", "Pytest", "Vitest", "JUnit 5", "Mockito", "MockMvc", "Linux"],
+  Backend: ["Spring Boot", "Spring Security", ".NET", "ASP.NET Core Web API", "Node.js", "Express.js", "FastAPI", "REST APIs", "gRPC", "Socket.io", "JPA/Hibernate", "Dapper", "SQLAlchemy", "JWT", "Role-Based Access Control (RBAC)"],
+  "Databases & Messaging": ["PostgreSQL", "PostGIS", "MySQL", "Microsoft SQL Server", "MongoDB", "Neo4j", "Redis", "Redpanda (Kafka)"],
+  "DevOps, Testing & Tools": ["Docker", "Docker Compose", "Nginx", "Flyway", "Alembic", "Postman", "Git", "GitHub Actions", "Pytest", "Vitest", "JUnit 5", "Mockito", "MockMvc", "Linux"],
   "Core CS": ["Data Structures & Algorithms", "Object-Oriented Programming (OOP)", "DBMS", "Operating Systems", "Computer Networks", "Concurrency Control"]
 };
 
