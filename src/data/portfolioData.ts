@@ -82,9 +82,9 @@ export const HERO_COPY = {
 };
 
 export const ABOUT_COPY = {
-  paragraph1: "I am a final-year Computer Science and Engineering undergraduate (Honors in AI & ML) at SKN Sinhgad College of Engineering, Pandharpur (2023–2027, CGPA: 7.52), currently working as a remote Full Stack Development Intern at Cognifyz IT Solutions Pvt. Ltd.",
+  paragraph1: "I am a final-year Computer Science and Engineering undergraduate (Honors in AI & ML) at SKN Sinhgad College of Engineering, Pandharpur (2023–2027, CGPA: 7.52), currently working as an on-site Software Developer Intern (.NET) at Altroz Technologies Pvt. Ltd., Pune.",
   paragraph2: "I enjoy working across both frontend interfaces and backend systems—whether that involves preventing duplicate seat reservations under concurrent requests using Redis atomic locks and JPA optimistic locking, streaming live location updates from 1,000 simulated vehicles onto an interactive map, or building spatial health-monitoring dashboards. I have also co-authored a published research paper and registered a patent for EpiGuard AI.",
-  internshipBadge: "Full Stack Development Intern @ Cognifyz IT Solutions Pvt. Ltd.",
+  internshipBadge: "Software Developer Intern (.NET) @ Altroz Technologies Pvt. Ltd.",
 };
 
 export const INTERNSHIP_EXPERIENCES: ExperienceItem[] = [
@@ -101,21 +101,7 @@ export const INTERNSHIP_EXPERIENCES: ExperienceItem[] = [
       "Learning layered architecture, dependency injection, database connectivity and API debugging while working with HRMS APIs using Postman.",
     ],
   },
-  {
-    title: "Full Stack Development Intern",
-    company: "Cognifyz IT Solutions Pvt. Ltd.",
-    location: "Remote",
-    status: "Active Internship",
-    period: "Oct 2026 – Present",
-    bullets: [
-      "Develop responsive frontend components using React and TypeScript and integrate them with backend REST APIs.",
-      "Implement form validation, API data fetching, and authentication-related features while following the application's access-control requirements.",
-      "Work with relational databases to design schemas, write SQL queries, and troubleshoot API and database integration issues.",
-    ],
-  },
 ];
-
-export const INTERNSHIP_EXPERIENCE: ExperienceItem = INTERNSHIP_EXPERIENCES[1];
 
 export const PROJECTS: Project[] = [
   {

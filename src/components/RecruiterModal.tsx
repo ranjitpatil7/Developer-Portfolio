@@ -110,10 +110,10 @@ export const RecruiterModal: React.FC<RecruiterModalProps> = ({
                   </div>
                   <div>
                     <div className="text-sm font-bold text-white leading-tight">
-                      Full Stack Intern
+                      Software Developer Intern (.NET)
                     </div>
                     <div className="text-xs text-neutral-400 mt-0.5">
-                      Cognifyz IT Solutions (Remote)
+                      Altroz Technologies (Pune, On-site)
                     </div>
                   </div>
                 </div>

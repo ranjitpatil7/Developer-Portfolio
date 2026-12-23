@@ -12,7 +12,7 @@
 
 ## ⚡ Overview
 
-Final-year Computer Science and Engineering undergraduate (Honors in AI & ML) at SKN Sinhgad College of Engineering and Full Stack Development Intern at Cognifyz IT Solutions Pvt. Ltd. 
+Final-year Computer Science and Engineering undergraduate (Honors in AI & ML) at SKN Sinhgad College of Engineering and Software Developer Intern (.NET) at Altroz Technologies Pvt. Ltd., Pune.
 
 This repository houses an Awwwards-caliber engineering portfolio designed to showcase backend systems, distributed architectures, concurrency control mechanisms, and modern web applications.
 

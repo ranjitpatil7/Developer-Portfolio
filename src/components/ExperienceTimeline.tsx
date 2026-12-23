@@ -36,7 +36,7 @@ export const ExperienceTimeline: React.FC = () => {
           Experience &amp; Education Timeline
         </h2>
         <p className="text-sm text-neutral-400 max-w-xl mt-2">
-          Verified industry experience, software engineering internships, and academic achievements.
+          Verified industry experience, software engineering internship, and academic achievements.
         </p>
       </div>
 

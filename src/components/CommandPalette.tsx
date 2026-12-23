@@ -187,7 +187,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     {
       id: 'nav-about',
       title: 'Jump to About Me',
-      subtitle: 'Final-year student at SKN SCOE & Cognifyz Intern',
+      subtitle: 'Final-year student at SKN SCOE & Altroz Technologies Intern',
       category: 'Navigation',
       icon: <Sparkles className="w-4 h-4 text-indigo-400" />,
       onSelect: () => scrollTo('about'),
@@ -195,7 +195,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     {
       id: 'nav-experience',
       title: 'Jump to Experience & Internship',
-      subtitle: 'Cognifyz IT Solutions Pvt. Ltd.',
+      subtitle: 'Altroz Technologies Pvt. Ltd. (Pune)',
       category: 'Navigation',
       icon: <FolderGit2 className="w-4 h-4 text-emerald-400" />,
       onSelect: () => scrollTo('experience'),

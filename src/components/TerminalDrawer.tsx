@@ -71,7 +71,7 @@ export const TerminalDrawer: React.FC<TerminalDrawerProps> = ({
             <p className="text-white font-bold">{PERSONAL_DETAILS.name}</p>
             <p className="text-emerald-400 font-mono">{PERSONAL_DETAILS.headlineRoles}</p>
             <p className="text-neutral-400">Final-year B.E. CSE (Honors AI &amp; ML) &bull; CGPA: 7.52</p>
-            <p className="text-neutral-400">Current Full Stack Development Intern @ Cognifyz IT Solutions Pvt. Ltd.</p>
+            <p className="text-neutral-400">Current Software Developer Intern (.NET) @ Altroz Technologies Pvt. Ltd. (Pune, On-site)</p>
           </div>
         );
         break;
